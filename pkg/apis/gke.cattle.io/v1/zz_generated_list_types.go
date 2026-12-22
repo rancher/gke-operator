@@ -29,7 +29,7 @@ import (
 // GKEClusterConfigList is a list of GKEClusterConfig resources
 type GKEClusterConfigList struct {
 	metav1.TypeMeta `json:",inline"`
-	metav1.ListMeta `json:"metadata"`
+	metav1.ListMeta `json:"metadata,omitempty"`
 
 	Items []GKEClusterConfig `json:"items"`
 }
